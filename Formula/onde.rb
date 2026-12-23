@@ -4,17 +4,17 @@
 class Onde < Formula
   desc 'Command-line interface for Onde Inference'
   homepage 'https://ondeinference.com'
-  version '0.7.0'
+  version '0.8.0'
   license 'MIT OR Apache-2.0'
 
   on_macos do
     on_arm do
-      url 'https://github.com/ondeinference/onde-cli/releases/download/v0.7.0/onde-macos-arm64.tar.gz'
-      sha256 '787a4ad64d3ae8eb0b73833487421fdd822b55421c4b0651dca0fde9e1c333c7'
+      url 'https://github.com/ondeinference/onde-cli/releases/download/v0.8.0/onde-macos-arm64.tar.gz'
+      sha256 'fcd59cd559fb4a569ef03687566fadce2102069eb71a3a01dced4f67967611dc'
     end
     on_intel do
-      url 'https://github.com/ondeinference/onde-cli/releases/download/v0.7.0/onde-macos-amd64.tar.gz'
-      sha256 'c6eafd12d11b02299fbc5a000fbbfaf44784d03a0d0fb0f68f9f9e659945004b'
+      url 'https://github.com/ondeinference/onde-cli/releases/download/v0.8.0/onde-macos-amd64.tar.gz'
+      sha256 '9e006281be2f190b51beaf3af824e815227ae1e7571b3aa79a51a0e68d707424'
     end
   end
 
